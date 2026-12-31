@@ -1,10 +1,12 @@
-# Reply Pulse 0.2.1 beta
+# Reply Pulse 0.2.1
 
-Highlight unread Bot Chat replies on expanded agent headings. Choose a tile, border or avatar ring and customise colour, timing and individual agents. The default is green for ten seconds, then steady until read.
+When a bot replies while you're in another chat, its row in the Hermes Desktop sidebar pulses green for ten seconds. The highlight stays until you open the chat.
 
-Keeps the original pulse deadline across stored segment changes and supports uniquely mapped agent aliases. Conflicting headings and invalidated roster entries suppress the highlight. Manual Desktop installation only. Unsupported sidebar and roster dependencies may break on update. See README.md and COMPATIBILITY.md. Independent code review and sandboxed Chromium fixture QA passed using simulated replies; native Desktop acceptance remains pending.
+[Download the plugin](https://github.com/affligem2001/reply-pulse/releases/download/v0.2.1/reply-pulse-0.2.1-standalone.zip) and follow the [installation instructions](https://github.com/affligem2001/reply-pulse#installation).
 
-Download `reply-pulse-0.2.1-standalone.zip` below. Extract `agent-reply-ring` into your local Hermes home's `desktop-plugins` folder and enable Reply Pulse under Plugins. [Installation and rollback](https://github.com/affligem2001/reply-pulse#install-the-beta).
+This version fixes a bug that could cut the pulse short during long chats. It also recognises bots listed under an alias, as long as the name matches just one bot.
+
+Reply Pulse works with expanded bots in the redesigned Agents sidebar. It's an unofficial plugin, so a Hermes update could break it. [Compatibility notes](https://github.com/affligem2001/reply-pulse/blob/main/COMPATIBILITY.md)
 
 MIT License - Copyright (c) 2026 affligem2001.
 

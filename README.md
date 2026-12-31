@@ -4,9 +4,9 @@ When a bot replies while you're in another chat, its row in the Hermes Desktop s
 
 If you'd rather keep it subtle, you can put a ring around the bot's avatar instead of lighting up the whole row. You can also give each bot its own colour or turn the effect off for the chatty ones.
 
-[Download Reply Pulse 0.2.1 beta](https://github.com/affligem2001/reply-pulse/releases/download/v0.2.1/reply-pulse-0.2.1-standalone.zip)
+[Download Reply Pulse 0.2.1](https://github.com/affligem2001/reply-pulse/releases/download/v0.2.1/reply-pulse-0.2.1-standalone.zip)
 
-## Install the beta
+## Installation
 
 1. Unzip the download. You'll see a folder called `agent-reply-ring`.
 2. Copy that folder into `desktop-plugins` on the computer where you run Hermes Desktop. That's usually `~/.hermes/desktop-plugins` or `%LOCALAPPDATA%\hermes\desktop-plugins` on Windows.
